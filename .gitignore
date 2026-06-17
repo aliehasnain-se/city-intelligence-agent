@@ -1,0 +1,11 @@
+# API Keys and Environment Variables
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Environments
+env/
+venv/
+.venv/
